@@ -85,7 +85,7 @@ void RUN::dirSet(t_CW_CCW dir_left, t_CW_CCW dir_right) {
   }else{
     digitalWrite(CW_R,HIGH);
   }
-  if(dir_right==MOT_FORWARD){
+  if(dir_left==MOT_FORWARD){
     digitalWrite(CW_L,LOW);
   }else{
     digitalWrite(CW_L,HIGH);

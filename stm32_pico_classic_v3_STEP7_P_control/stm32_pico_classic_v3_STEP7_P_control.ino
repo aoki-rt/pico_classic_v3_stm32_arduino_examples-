@@ -42,11 +42,11 @@ HardwareTimer *Timer3 = new HardwareTimer(TIM3);//PWM_L PA7
 #define MIN_SPEED (MIN_HZ*PULSE)
 
 
-#define AD_RIGHT_S PA0
-#define AD_LEFT_F PA1
-#define AD_RIGHT_F PA2
-#define AD_LEFT_S PC3
-#define AD_VDD PA3
+#define AD_LEFT_S PC1
+#define AD_RIGHT_S PC2
+#define AD_LEFT_F PC3
+#define AD_RIGHT_F PA0
+#define AD_VDD PA1
 
 #define SLED_FR PC8
 #define SLED_FL PC9
